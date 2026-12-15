@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+  <meta name="theme-color" content="#8cc4ff">
+  <meta name="description" content="HEMTON.AI — a premium AI assistant with chat, voice and memory.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <title>HEMTON.AI</title>
+</head>
+
+<body>
+
+  <!-- ===== SKY BACKDROP (decorative) ===== -->
+  <div class="sky" aria-hidden="true">
+    <div class="sky-sun"></div>
+    <div class="sky-clouds sky-clouds-a"></div>
+    <div class="sky-clouds sky-clouds-b"></div>
+  </div>
+
+  <div class="app">
+
+    <!-- ===== TOP BAR ===== -->
+
+    <header class="topbar glass">
+
+      <button
+        id="historyBtn"
+        class="icon-btn history-btn"
+        title="Chat history"
+        aria-label="Open chat history"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      </button>
+
+      <div class="brand">
+        <span class="orb orb-sm" aria-hidden="true"><span class="orb-core"></span><span class="orb-shine"></span></span>
+
+        <div class="brand-text">
+          <div class="brand-name"><strong>HEMTON</strong><span>.AI</span></div>
+          <small>Your AI assistant</small>
+        </div>
+      </div>
+
+      <button
+        id="clearBtn"
+        class="icon-btn"
+        title="New chat"
+        aria-label="New chat"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      </button>
+
+    </header>
+
+
+    <!-- ===== CHAT HISTORY SIDEBAR ===== -->
+
+    <aside id="sidebar" class="sidebar glass" aria-label="Chat history">
+
+      <div class="sidebar-header">
+        <strong>Chat history</strong>
+
+        <button
+          id="closeSidebar"
+          class="icon-btn sidebar-close"
+          title="Close"
+          aria-label="Close chat history"
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <button id="sidebarNewChat" class="new-chat-btn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+        New chat
+      </button>
+
+      <div id="historyList" class="history-list">
+        <div class="history-empty">
+          Your conversations will appear here.
+        </div>
+      </div>
+
+    </aside>
+
+
+    <!-- ===== SIDEBAR OVERLAY ===== -->
+
+    <div id="sidebarOverlay" class="sidebar-overlay"></div>
+
+
+    <!-- ===== CHAT ===== -->
+
+    <main id="chat" class="chat">
+
+      <section id="welcome" class="welcome">
+
+        <div class="orb-stage" id="orbStage">
+          <div class="orb-halo" aria-hidden="true"></div>
+          <div class="orb-float">
+            <div class="orb orb-hero" id="heroOrb" role="img" aria-label="HEMTON AI orb">
+              <span class="orb-core"></span>
+              <span class="orb-shine"></span>
+            </div>
+          </div>
+          <div class="orb-ring" aria-hidden="true"></div>
+          <div class="orb-shadow" aria-hidden="true"></div>
+        </div>
+
+        <h1>How can I help?</h1>
+
+        <p>
+          Chat with Hemton, use your voice,
+          and keep your conversations on this device.
+        </p>
+
+        <div class="suggestions">
+
+          <button>
+            Explain something simply
+          </button>
+
+          <button>
+            Help me plan my day
+          </button>
+
+          <button>
+            Write something for me
+          </button>
+
+        </div>
+
+      </section>
+
+    </main>
+
+
+    <!-- ===== STATUS ===== -->
+
+    <div
+      id="status"
+      class="status"
+      aria-live="polite"
+    ></div>
+
+
+    <!-- ===== COMPOSER ===== -->
+
+    <form id="composer" class="composer glass">
+
+      <textarea
+        id="prompt"
+        rows="1"
+        placeholder="Message Hemton..."
+        autocomplete="off"
+        enterkeyhint="send"
+        aria-label="Message Hemton"
+      ></textarea>
+
+      <button
+        type="button"
+        id="micBtn"
+        class="round mic"
+        title="Voice input"
+        aria-label="Voice input"
+      >
+        <svg class="i-mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+        <svg class="i-stop" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="7" width="10" height="10" rx="2.5"/></svg>
+      </button>
+
+      <button
+        type="submit"
+        id="sendBtn"
+        class="send round"
+        title="Send"
+        aria-label="Send message"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg>
+      </button>
+
+    </form>
+
+
+    <div class="footer">
+      Hemton can make mistakes. Check important information.
+    </div>
+
+  </div>
+
+
+  <script src="/app.js"></script>
+
+</body>
+</html>
