@@ -1,0 +1,15 @@
+{
+  "name": "HEMTON.AI",
+  "short_name": "Hemton",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#bfe0ff",
+  "theme_color": "#8cc4ff",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
